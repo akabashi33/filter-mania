@@ -1,0 +1,2 @@
+/* Crossline visual tools retain the existing design tokens and card styling. */
+.visual-tools{margin-top:42px}.guide-frame{margin:14px 0;border:1px solid var(--line);background:#fbfcfa}.guide-frame img{display:block;width:100%;height:auto}.card label{display:block;font-size:12px;color:var(--muted)}.card label select{display:block;width:100%;padding:10px;margin-top:8px;border:1px solid var(--line);background:white;border-radius:4px}
