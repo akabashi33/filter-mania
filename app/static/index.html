@@ -2,18 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Filter Mania — Evidence-first filter intelligence</title>
-  <link rel="stylesheet" href="/static/styles.css">
+  <meta name="description" content="Search Crossline filter records and explore evidence-first equipment fitment categories.">
+  <title>Crossline — Equipment & Filter Intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/equipment.css">
 </head>
 <body>
-  <header class="topbar"><a class="brand" href="/">FILTER<span>MANIA</span></a><span class="tagline">Industrial filtration intelligence</span><a href="/docs" class="api-link">API</a></header>
+  <header class="topbar"><a class="brand" href="/">CROSS<span>LINE</span></a><span class="tagline">Equipment & filtration intelligence</span><a href="/docs" class="api-link">API</a></header>
   <main>
-    <section class="hero"><p class="eyebrow">PARTS • SPECS • EVIDENCE</p><h1>Find the filter.<br><em>Validate the fit.</em></h1><p class="intro">Search across filter manufacturers and research documented alternatives. Every relationship is labeled by evidence status—no guesswork presented as verification.</p>
-      <form id="search-form" class="search"><input id="query" aria-label="Part number or manufacturer" placeholder="Enter a part number or manufacturer" required><select id="category" aria-label="Filter category"><option value="">All categories</option></select><button type="submit">Search</button></form>
-      <p class="helper">Part numbers are preserved as supplied. No catalog matches are invented.</p>
+    <section class="hero equipment-hero"><p class="eyebrow">PARTS • MACHINES • EVIDENCE</p><h1>Find the right filter.<br><em>Start with your machine.</em></h1><p class="intro">Search a part number, manufacturer, equipment model, engine or filter function. Results only represent records currently documented in Crossline.</p>
+      <form id="search-form" class="search"><input id="query" aria-label="Search part, equipment, engine or filter function" placeholder="e.g. Bobcat E35, Cummins X15 or a part number" required><select id="category" aria-label="Filter product category"><option value="">All filter categories</option></select><button type="submit">Search</button></form>
+      <p class="helper">A name match or cross-reference alone does not confirm equipment fitment. Configuration-specific evidence is required.</p>
     </section>
-    <section class="results-wrap"><div class="section-heading"><h2>Search results</h2><span id="result-count"></span></div><div id="results" class="results"><div class="empty">Search a part number to explore the available records.</div></div></section>
-    <section class="below-grid"><article class="card"><p class="eyebrow">RESEARCH QUEUE</p><h2>Couldn't find it?</h2><p>Unmatched lookups become research opportunities. Submit a part number for follow-up.</p><form id="submission-form"><input id="submit-part" placeholder="Part number" required><input id="submit-manufacturer" placeholder="Manufacturer (optional)"><button class="secondary" type="submit">Submit for research</button></form><div id="submission-message" class="message"></div></article><article class="card"><p class="eyebrow">EVIDENCE STANDARD</p><h2>Compatibility is not a guess.</h2><ul><li>Manufacturer-documented interchange</li><li>Technically verified equivalent</li><li>Conditional alternative / candidate</li><li>Rejected matches retained as warnings</li></ul><p class="muted">A similarity score or dimensions alone never qualifies a replacement as verified.</p></article></section>
-  </main><footer><span>Filter Mania · Research database foundation</span><span>Coverage counts are not represented as targets achieved.</span></footer>
-<script src="/static/app.js"></script>
+    <section class="browse-section"><div class="section-heading"><div><p class="eyebrow">BROWSE APPLICATIONS</p><h2>Shop by equipment</h2></div><span class="muted">Explore the catalog structure</span></div><div id="equipment-categories" class="category-grid"></div></section>
+    <section class="browse-section filter-function-section"><div class="section-heading"><div><p class="eyebrow">FILTER FUNCTION</p><h2>Shop by filter type</h2></div><span class="muted">Choose a function to search documented product records</span></div><div id="filter-functions" class="function-list"></div></section>
+    <section class="results-wrap"><div class="section-heading"><h2>Search results</h2><span id="result-count"></span></div><div id="results" class="results"><div class="empty">Search by machine, engine, filter function or part number.</div></div></section>
+    <section class="below-grid"><article class="card"><p class="eyebrow">RESEARCH QUEUE</p><h2>Couldn't find it?</h2><p>Submit a part number for follow-up research. A submission is not an application or compatibility determination.</p><form id="submission-form"><label for="submit-part">Part number</label><input id="submit-part" required><label for="submit-maker">Manufacturer (optional)</label><input id="submit-maker"><button type="submit">Submit for research</button></form><p id="submission-status" role="status"></p></article><article class="card data-note"><p class="eyebrow">EVIDENCE FIRST</p><h2>What is documented?</h2><p>Unverified leads, product cross-references and exact equipment applications are different evidence types. Crossline does not infer a fitment from a similar part number or shared engine alone.</p><a href="/docs">Explore the API documentation →</a></article></section>
+  </main><footer><span>Crossline · Evidence-first filtration intelligence</span><span>Manufacturer names and taxonomy are not verified application coverage.</span></footer>
+<script src="/static/equipment.js"></script>
 </body></html>
