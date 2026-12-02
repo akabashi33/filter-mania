@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filter Mania — Evidence-first filter intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">FILTER<span>MANIA</span></a><span class="tagline">Industrial filtration intelligence</span><a href="/docs" class="api-link">API</a></header>
+  <main>
+    <section class="hero"><p class="eyebrow">PARTS • SPECS • EVIDENCE</p><h1>Find the filter.<br><em>Validate the fit.</em></h1><p class="intro">Search across filter manufacturers and research documented alternatives. Every relationship is labeled by evidence status—no guesswork presented as verification.</p>
+      <form id="search-form" class="search"><input id="query" aria-label="Part number or manufacturer" placeholder="Enter a part number or manufacturer" required><select id="category" aria-label="Filter category"><option value="">All categories</option></select><button type="submit">Search</button></form>
+      <p class="helper">Part numbers are preserved as supplied. No catalog matches are invented.</p>
+    </section>
+    <section class="results-wrap"><div class="section-heading"><h2>Search results</h2><span id="result-count"></span></div><div id="results" class="results"><div class="empty">Search a part number to explore the available records.</div></div></section>
+    <section class="below-grid"><article class="card"><p class="eyebrow">RESEARCH QUEUE</p><h2>Couldn't find it?</h2><p>Unmatched lookups become research opportunities. Submit a part number for follow-up.</p><form id="submission-form"><input id="submit-part" placeholder="Part number" required><input id="submit-manufacturer" placeholder="Manufacturer (optional)"><button class="secondary" type="submit">Submit for research</button></form><div id="submission-message" class="message"></div></article><article class="card"><p class="eyebrow">EVIDENCE STANDARD</p><h2>Compatibility is not a guess.</h2><ul><li>Manufacturer-documented interchange</li><li>Technically verified equivalent</li><li>Conditional alternative / candidate</li><li>Rejected matches retained as warnings</li></ul><p class="muted">A similarity score or dimensions alone never qualifies a replacement as verified.</p></article></section>
+  </main><footer><span>Filter Mania · Research database foundation</span><span>Coverage counts are not represented as targets achieved.</span></footer>
+<script src="/static/app.js"></script>
+</body></html>
