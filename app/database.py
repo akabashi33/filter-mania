@@ -12,6 +12,11 @@ SessionLocal = sessionmaker(bind=engine, autoflush=False, expire_on_commit=False
 class Base(DeclarativeBase):
     pass
 
+# Import extensions after Base exists so metadata.create_all() registers their
+# tables alongside the established product, evidence, and visual-system schema.
+# This import only defines tables: it does not invent or seed fitment records.
+from . import equipment_models as _equipment_models  # noqa: E402,F401
+
 def get_db():
     db = SessionLocal()
     try:
